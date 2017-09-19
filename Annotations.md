@@ -1,4 +1,4 @@
-# Lifecycle functions
+# Lifecycle Events
 
 **ONAM** has support for four types of lifecycle functions, that you can make use of to do validations, pre or post processing.
 
