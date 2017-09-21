@@ -11,13 +11,12 @@ There are four modes of logging available.
 
 You may activate debug mode using,
 ```
-L.getInstance().setDebug(true);
+Entity.init(this, true);
 ```
 
 Inorder to get a bit of in-depth information, you may activate verbose mode.
 ```
-L.getInstance().setDebug(true);
-L.getInstance().setVerbose(true);
+Entity.init(this, true, true);
 ```
 
 Rest of the two modes available are warning and error logs, they are activated by default and cant be overridden.
