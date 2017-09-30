@@ -36,7 +36,7 @@ There are 2 types of projects,
 * On going project with existing sqlite database.
 * A new project or an existing project that you plan to add a database functionality to.
 
-For the first type of users you need to read the migration wiki *(will be made available soon)*
+For the first type of users you need to read the [migration wiki](https://github.com/basilgregory/ONAM4Android/wiki/Migration)
 
 For new database users,
 
@@ -273,6 +273,5 @@ Correspondingly in **User** entity, the tableName should be same.
 ```
 
 **@ManyToMany** mapping should *mandatorily* have tableName and enitity class to be mapped with.
-
 
 
