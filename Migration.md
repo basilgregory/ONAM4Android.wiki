@@ -21,7 +21,7 @@ For column name, use
 @Column(name="column_name")
 ```
     @Column(name = "created_at")
-    public long getCreated_at() {
+    public long getCreatedAt() {
         return created_at;
     }
 ```
