@@ -22,7 +22,7 @@ repositories {
 And
 ```
 dependencies {
-    compile 'com.github.basilgregory:ONAM4Android:1.0'
+    compile 'com.github.basilgregory:ONAM4Android:2.0'
 }
 ```
 
@@ -52,10 +52,17 @@ Tables: **post, comment, user**.
 
 You need to call init() function in your launcher Activity onCreate().
 
+If @DB annonation is defined in Activity Class file.
 ```
-Entity.init(this);
+    Entity.init(this);
 ```
-More on init function [Activate Logs using init()](https://github.com/basilgregory/ONAM4Android/wiki/Logs)
+Incase @DB annonation is defined in separate Class file.
+
+```
+    Entity.init(this, objectOfClass);
+```
+For information on how to activate logs [Activate Logs using log()](https://github.com/basilgregory/ONAM4Android/wiki/Logs)
+
 
 You need to specify the Entity classes using @DB annotation along with name and version of your database, in the same launcher Activity.
 
@@ -273,4 +280,3 @@ Correspondingly in **User** entity, the tableName should be same.
 ```
 
 **@ManyToMany** mapping should *mandatorily* have tableName and enitity class to be mapped with.
-
