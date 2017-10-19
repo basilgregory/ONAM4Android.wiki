@@ -4,6 +4,8 @@ The primary key in ONAM for all tables are maintained internally (auto generated
 
 Methods to fetch data from database. All methods are available in Entity class.
 
+
+## Find by ID
 In-order to find a row by its id,
 ```
    User user = User.find(User.class, 1);
