@@ -1,5 +1,3 @@
-# Entity Mappings
-
 Based on the demo application,
 
 Lets consider the below database requirements.  
